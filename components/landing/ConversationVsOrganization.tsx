@@ -23,7 +23,7 @@ export default function ConversationVsOrganization() {
     <section className="landing-section bg-su-paper">
       <div className="landing-container">
         <h2 className="landing-statement mx-auto max-w-4xl text-center text-su-text">
-          Gong listens to your calls. SellerUnblocked listens to your sales organization.
+          Most sales tools listen to your calls. SellerUnblocked listens to your sales organization.
         </h2>
         <p className="landing-body-lg mx-auto mt-8 max-w-[44rem] text-center text-su-secondary">
           Conversation intelligence helps teams understand what happens in customer conversations. SellerUnblocked
