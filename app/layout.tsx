@@ -13,7 +13,7 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: 'SellerUnblocked | AI Revenue Friction Intelligence',
+  title: 'SellerUnblocked | Revenue Friction Intelligence',
   description:
     'SellerUnblocked uses UnblockedAI to continuously listen to your sales organization, uncover revenue friction across process, product, marketing, pricing, enablement and more, and tell leaders what to fix first.',
   keywords: [
@@ -28,13 +28,13 @@ export const metadata: Metadata = {
     'GTM intelligence',
   ],
   openGraph: {
-    title: 'SellerUnblocked | AI Revenue Friction Intelligence',
+    title: 'SellerUnblocked | Revenue Friction Intelligence',
     description: 'Find what’s blocking revenue. Fix what matters first.',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'SellerUnblocked | AI Revenue Friction Intelligence',
+    title: 'SellerUnblocked | Revenue Friction Intelligence',
     description: 'Find what’s blocking revenue. Fix what matters first.',
   },
 }

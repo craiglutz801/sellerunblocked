@@ -29,7 +29,7 @@ export default function OpenGraphImage() {
           <div style={{ display: 'flex', alignItems: 'flex-end', justifyContent: 'space-between', gap: 48 }}>
             <div style={{ display: 'flex', flexDirection: 'column', maxWidth: 680 }}>
               <div style={{ display: 'flex', fontSize: 18, letterSpacing: 3, color: '#91d4ff', textTransform: 'uppercase' }}>
-                AI revenue friction intelligence
+                Revenue Friction Intelligence
               </div>
               <div style={{ display: 'flex', marginTop: 22, fontSize: 68, fontWeight: 650, letterSpacing: -2.5, lineHeight: 1.02 }}>
                 Find what’s blocking revenue.

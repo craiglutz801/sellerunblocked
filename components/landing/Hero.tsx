@@ -7,7 +7,7 @@ export default function Hero() {
       <div className="landing-grid-dark pointer-events-none absolute inset-0 opacity-80" aria-hidden />
       <div className="landing-hero-container relative px-5 pb-14 pt-28 sm:px-8 sm:pb-16 sm:pt-32 lg:px-10 lg:pb-16 lg:pt-[6.75rem]">
         <div className="mx-auto max-w-[68rem] text-center">
-          <p className="landing-eyebrow landing-eyebrow-dark">AI revenue friction intelligence</p>
+          <p className="landing-eyebrow landing-eyebrow-dark">Revenue Friction Intelligence</p>
           <h1 className="mx-auto mt-4 max-w-[18ch] text-[clamp(2.5rem,4.5vw,3.65rem)] font-semibold leading-[1.02] tracking-[-0.046em] text-white [text-wrap:balance] sm:max-w-none">
             Find what’s blocking revenue. Fix what matters first.
           </h1>
