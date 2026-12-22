@@ -24,7 +24,7 @@ export default function Footer() {
               powered by <UnblockedMark />
             </p>
             <p className="mt-4 text-sm leading-relaxed text-su-secondary">
-              AI revenue friction intelligence for the operating reality around your sellers.
+              Revenue Friction Intelligence for the operating reality around your sellers.
             </p>
           </div>
           <nav className="flex flex-wrap gap-x-6 gap-y-3 text-sm text-su-secondary" aria-label="Footer">
